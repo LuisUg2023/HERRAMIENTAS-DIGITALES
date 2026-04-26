@@ -1,0 +1,40 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                        BALENA-ETCHER
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Balena Etcher es una herramienta gratuita y de código abierto que sirve para grabar imágenes de disco(como archivos .iso o .img) en memorias USB o tarjetas SD.
+
+Características principales:
+
+Interfaz simple e intuitiva (solo seleccionar archivo, dispositivo y grabar)
+Compatible con Windows, macOS y Linux
+Permite crear USB booteables fácilmente
+Verificación automática después de la grabación para evitar errores
+Soporta archivos comprimidos (como .zip) sin necesidad de extraerlos
+Incluye medidas de seguridad para evitar borrar discos incorrectos
+Código abierto, desarrollada por Balena
+
+Es muy utilizada para instalar sistemas operativos o preparar dispositivos como Raspberry Pi de forma rápida y segura.
+-------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+                                                            RUFUS
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+Rufus es una herramienta gratuita y ligera para Windows que permite crear unidades USB booteables a partir de archivos de imagen como .iso.
+Es ampliamente utilizada para instalar sistemas operativos o ejecutar herramientas de recuperación desde un USB.
+
+Características principales:
+
+Alta velocidad de grabación en comparación con otras herramientas
+Compatible con múltiples sistemas de arranque (BIOS y UEFI)
+Permite formatear unidades USB en diferentes sistemas de archivos (FAT32, NTFS, exFAT)
+Soporta la creación de medios booteables para Windows, Linux y otras utilidades
+Opciones avanzadas de configuración (esquema de partición, tipo de arranque, etc.)
+Versión portátil (no requiere instalación)
+-------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------
+Detección automática de dispositivos USB conectados
+
+Es una opción muy popular para usuarios que necesitan mayor control y rapidez al crear medios de instalación.
